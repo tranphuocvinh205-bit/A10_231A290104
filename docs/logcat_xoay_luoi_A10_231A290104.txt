@@ -1,0 +1,36 @@
+--------- beginning of main
+12-21 00:17:26.555 D/A10_231A290104( 5127): notifyItemRemoved(0) – ảnh gốc #1, còn 7/8 ảnh
+12-21 00:17:28.873 D/A10_231A290104( 5127): MainActivity onSaveInstanceState: soCot=3, soLe=false, soAnh=7
+12-21 00:17:28.952 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(3)
+12-21 00:17:28.952 D/A10_231A290104( 5127): apDungKieuLuoi: 3 cột, soLe=false, soLanTaoO=0
+12-21 00:17:28.953 D/A10_231A290104( 5127): MainActivity onCreate: savedInstanceState=true, soCot=3, soLe=false, soAnh=7
+12-21 00:17:29.002 D/A10_231A290104( 5127): onCreateViewHolder #1 (viewType=0)
+12-21 00:17:29.007 D/A10_231A290104( 5127): onBindViewHolder vt=0 [Ảnh 2]
+12-21 00:17:29.026 D/A10_231A290104( 5127): onCreateViewHolder #2 (viewType=0)
+12-21 00:17:29.034 D/A10_231A290104( 5127): onBindViewHolder vt=1 [Ảnh 3]
+12-21 00:17:29.039 D/A10_231A290104( 5127): onCreateViewHolder #3 (viewType=0)
+12-21 00:17:29.046 D/A10_231A290104( 5127): onBindViewHolder vt=2 [Ảnh 4]
+12-21 00:17:29.062 D/A10_231A290104( 5127): onCreateViewHolder #4 (viewType=0)
+12-21 00:17:29.070 D/A10_231A290104( 5127): onBindViewHolder vt=3 [Ảnh 5]
+12-21 00:17:29.077 D/A10_231A290104( 5127): onCreateViewHolder #5 (viewType=0)
+12-21 00:17:29.096 D/A10_231A290104( 5127): onBindViewHolder vt=4 [Ảnh 6]
+12-21 00:17:29.102 D/A10_231A290104( 5127): onCreateViewHolder #6 (viewType=0)
+12-21 00:17:29.103 D/A10_231A290104( 5127): onBindViewHolder vt=5 [Ảnh 7]
+12-21 00:17:33.749 D/A10_231A290104( 5127): MainActivity onSaveInstanceState: soCot=3, soLe=false, soAnh=7
+12-21 00:17:33.832 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(3)
+12-21 00:17:33.832 D/A10_231A290104( 5127): apDungKieuLuoi: 3 cột, soLe=false, soLanTaoO=0
+12-21 00:17:33.832 D/A10_231A290104( 5127): MainActivity onCreate: savedInstanceState=true, soCot=3, soLe=false, soAnh=7
+12-21 00:17:33.892 D/A10_231A290104( 5127): onCreateViewHolder #1 (viewType=0)
+12-21 00:17:33.893 D/A10_231A290104( 5127): onBindViewHolder vt=0 [Ảnh 2]
+12-21 00:17:33.897 D/A10_231A290104( 5127): onCreateViewHolder #2 (viewType=0)
+12-21 00:17:33.898 D/A10_231A290104( 5127): onBindViewHolder vt=1 [Ảnh 3]
+12-21 00:17:33.902 D/A10_231A290104( 5127): onCreateViewHolder #3 (viewType=0)
+12-21 00:17:33.902 D/A10_231A290104( 5127): onBindViewHolder vt=2 [Ảnh 4]
+12-21 00:17:33.905 D/A10_231A290104( 5127): onCreateViewHolder #4 (viewType=0)
+12-21 00:17:33.905 D/A10_231A290104( 5127): onBindViewHolder vt=3 [Ảnh 5]
+12-21 00:17:33.906 D/A10_231A290104( 5127): onCreateViewHolder #5 (viewType=0)
+12-21 00:17:33.908 D/A10_231A290104( 5127): onBindViewHolder vt=4 [Ảnh 6]
+12-21 00:17:33.909 D/A10_231A290104( 5127): onCreateViewHolder #6 (viewType=0)
+12-21 00:17:33.910 D/A10_231A290104( 5127): onBindViewHolder vt=5 [Ảnh 7]
+12-21 00:17:33.913 D/A10_231A290104( 5127): onCreateViewHolder #7 (viewType=0)
+12-21 00:17:33.913 D/A10_231A290104( 5127): onBindViewHolder vt=6 [Ảnh 8]

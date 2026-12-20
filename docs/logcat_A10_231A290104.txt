@@ -1,0 +1,82 @@
+--------- beginning of main
+12-21 00:11:30.618 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(3)
+12-21 00:11:30.619 D/A10_231A290104( 5127): apDungKieuLuoi: 3 cột, soLe=false, soLanTaoO=0
+12-21 00:11:30.620 D/A10_231A290104( 5127): MainActivity onCreate: savedInstanceState=false, soCot=3, soLe=false, soAnh=8
+12-21 00:11:30.743 D/A10_231A290104( 5127): onCreateViewHolder #1 (viewType=0)
+12-21 00:11:30.752 D/A10_231A290104( 5127): onBindViewHolder vt=0 [Ảnh 1]
+12-21 00:11:30.757 D/A10_231A290104( 5127): onCreateViewHolder #2 (viewType=0)
+12-21 00:11:30.761 D/A10_231A290104( 5127): onBindViewHolder vt=1 [Ảnh 2]
+12-21 00:11:30.766 D/A10_231A290104( 5127): onCreateViewHolder #3 (viewType=0)
+12-21 00:11:30.770 D/A10_231A290104( 5127): onBindViewHolder vt=2 [Ảnh 3]
+12-21 00:11:30.780 D/A10_231A290104( 5127): onCreateViewHolder #4 (viewType=0)
+12-21 00:11:30.787 D/A10_231A290104( 5127): onBindViewHolder vt=3 [Ảnh 4]
+12-21 00:11:30.791 D/A10_231A290104( 5127): onCreateViewHolder #5 (viewType=0)
+12-21 00:11:30.796 D/A10_231A290104( 5127): onBindViewHolder vt=4 [Ảnh 5]
+12-21 00:11:30.801 D/A10_231A290104( 5127): onCreateViewHolder #6 (viewType=0)
+12-21 00:11:30.805 D/A10_231A290104( 5127): onBindViewHolder vt=5 [Ảnh 6]
+12-21 00:11:30.813 D/A10_231A290104( 5127): onCreateViewHolder #7 (viewType=0)
+12-21 00:11:30.817 D/A10_231A290104( 5127): onBindViewHolder vt=6 [Ảnh 7]
+12-21 00:11:30.822 D/A10_231A290104( 5127): onCreateViewHolder #8 (viewType=0)
+12-21 00:11:30.825 D/A10_231A290104( 5127): onBindViewHolder vt=7 [Ảnh 8]
+12-21 00:11:39.238 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(4)
+12-21 00:11:39.239 D/A10_231A290104( 5127): apDungKieuLuoi: 4 cột, soLe=false, soLanTaoO=8
+12-21 00:11:41.736 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(2)
+12-21 00:11:41.738 D/A10_231A290104( 5127): apDungKieuLuoi: 2 cột, soLe=false, soLanTaoO=8
+12-21 00:11:44.252 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(3)
+12-21 00:11:44.253 D/A10_231A290104( 5127): apDungKieuLuoi: 3 cột, soLe=false, soLanTaoO=8
+12-21 00:11:46.615 D/A10_231A290104( 5127): LayoutManager = StaggeredGridLayoutManager(3, VERTICAL)
+12-21 00:11:46.616 D/A10_231A290104( 5127): apDungKieuLuoi: 3 cột, soLe=true, soLanTaoO=8
+12-21 00:11:46.712 D/A10_231A290104( 5127): onCreateViewHolder #9 (viewType=1)
+12-21 00:11:46.712 D/A10_231A290104( 5127): onBindViewHolder vt=0 [Ảnh 1]
+12-21 00:11:46.725 D/A10_231A290104( 5127): onCreateViewHolder #10 (viewType=1)
+12-21 00:11:46.753 D/A10_231A290104( 5127): onBindViewHolder vt=1 [Ảnh 2]
+12-21 00:11:46.784 D/A10_231A290104( 5127): onCreateViewHolder #11 (viewType=1)
+12-21 00:11:46.789 D/A10_231A290104( 5127): onBindViewHolder vt=2 [Ảnh 3]
+12-21 00:11:46.793 D/A10_231A290104( 5127): onCreateViewHolder #12 (viewType=1)
+12-21 00:11:46.797 D/A10_231A290104( 5127): onBindViewHolder vt=3 [Ảnh 4]
+12-21 00:11:46.802 D/A10_231A290104( 5127): onCreateViewHolder #13 (viewType=1)
+12-21 00:11:46.803 D/A10_231A290104( 5127): onBindViewHolder vt=4 [Ảnh 5]
+12-21 00:11:46.805 D/A10_231A290104( 5127): onCreateViewHolder #14 (viewType=1)
+12-21 00:11:46.806 D/A10_231A290104( 5127): onBindViewHolder vt=5 [Ảnh 6]
+12-21 00:11:46.808 D/A10_231A290104( 5127): onCreateViewHolder #15 (viewType=1)
+12-21 00:11:46.815 D/A10_231A290104( 5127): onBindViewHolder vt=6 [Ảnh 7]
+12-21 00:11:46.819 D/A10_231A290104( 5127): onCreateViewHolder #16 (viewType=1)
+12-21 00:11:46.820 D/A10_231A290104( 5127): onBindViewHolder vt=7 [Ảnh 8]
+12-21 00:11:49.419 D/A10_231A290104( 5127): LayoutManager = StaggeredGridLayoutManager(4, VERTICAL)
+12-21 00:11:49.422 D/A10_231A290104( 5127): apDungKieuLuoi: 4 cột, soLe=true, soLanTaoO=16
+12-21 00:11:51.683 D/A10_231A290104( 5127): LayoutManager = StaggeredGridLayoutManager(2, VERTICAL)
+12-21 00:11:51.684 D/A10_231A290104( 5127): apDungKieuLuoi: 2 cột, soLe=true, soLanTaoO=16
+12-21 00:11:58.785 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(2)
+12-21 00:11:58.790 D/A10_231A290104( 5127): apDungKieuLuoi: 2 cột, soLe=false, soLanTaoO=16
+12-21 00:11:58.801 D/A10_231A290104( 5127): onBindViewHolder vt=0 [Ảnh 1]
+12-21 00:11:58.802 D/A10_231A290104( 5127): onBindViewHolder vt=1 [Ảnh 2]
+12-21 00:11:58.807 D/A10_231A290104( 5127): onBindViewHolder vt=2 [Ảnh 3]
+12-21 00:11:58.817 D/A10_231A290104( 5127): onBindViewHolder vt=3 [Ảnh 4]
+12-21 00:11:58.819 D/A10_231A290104( 5127): onBindViewHolder vt=4 [Ảnh 5]
+12-21 00:11:58.822 D/A10_231A290104( 5127): onCreateViewHolder #17 (viewType=0)
+12-21 00:11:58.824 D/A10_231A290104( 5127): onBindViewHolder vt=5 [Ảnh 6]
+12-21 00:11:58.832 D/A10_231A290104( 5127): onCreateViewHolder #18 (viewType=0)
+12-21 00:11:58.833 D/A10_231A290104( 5127): onBindViewHolder vt=6 [Ảnh 7]
+12-21 00:11:58.835 D/A10_231A290104( 5127): onCreateViewHolder #19 (viewType=0)
+12-21 00:11:58.835 D/A10_231A290104( 5127): onBindViewHolder vt=7 [Ảnh 8]
+12-21 00:12:00.836 D/A10_231A290104( 5127): LayoutManager = GridLayoutManager(3)
+12-21 00:12:00.837 D/A10_231A290104( 5127): apDungKieuLuoi: 3 cột, soLe=false, soLanTaoO=19
+12-21 00:12:03.062 D/A10_231A290104( 5127): GridViewActivity onCreate: GridView + BaseAdapter, soCot=3
+12-21 00:12:04.400 D/A10_231A290104( 5127): MainActivity onSaveInstanceState: soCot=3, soLe=false, soAnh=8
+12-21 00:12:06.169 D/A10_231A290104( 5127): GridView setNumColumns(4)
+12-21 00:12:08.433 D/A10_231A290104( 5127): GridView setNumColumns(2)
+12-21 00:12:15.047 D/A10_231A290104( 5127): notifyItemRemoved(2) – ảnh gốc #3, còn 7/8 ảnh
+12-21 00:12:17.326 D/A10_231A290104( 5127): notifyItemInserted(2) – hoàn tác xóa Ảnh 3
+12-21 00:12:17.333 D/A10_231A290104( 5127): onBindViewHolder vt=2 [Ảnh 3]
+12-21 00:12:19.840 D/A10_231A290104( 5127): onAnhClick: viTri=4 [Ảnh 5] → mở ViewerActivity
+12-21 00:12:20.373 D/A10_231A290104( 5127): Viewer onCreate: savedInstanceState=false, viTriMo=4, pager.getCurrentItem()=4
+12-21 00:12:21.217 D/A10_231A290104( 5127): MainActivity onSaveInstanceState: soCot=3, soLe=false, soAnh=8
+12-21 00:12:23.565 D/A10_231A290104( 5127): Viewer onPageSelected: trang 6/8
+12-21 00:12:26.114 D/A10_231A290104( 5127): Viewer onPageSelected: trang 7/8
+12-21 00:12:28.691 D/A10_231A290104( 5127): Viewer onCreate: savedInstanceState=true, viTriMo=4, pager.getCurrentItem()=0
+12-21 00:12:28.693 D/A10_231A290104( 5127): Viewer onRestoreInstanceState: ViewPager2 tự khôi phục trang 7/8
+12-21 00:12:28.766 D/A10_231A290104( 5127): Viewer onPageSelected: trang 7/8
+12-21 00:12:33.083 D/A10_231A290104( 5127): Viewer onPageSelected: trang 8/8
+12-21 00:12:37.443 D/A10_231A290104( 5127): Viewer onCreate: savedInstanceState=true, viTriMo=4, pager.getCurrentItem()=0
+12-21 00:12:37.447 D/A10_231A290104( 5127): Viewer onRestoreInstanceState: ViewPager2 tự khôi phục trang 8/8
+12-21 00:12:37.479 D/A10_231A290104( 5127): Viewer onPageSelected: trang 8/8
