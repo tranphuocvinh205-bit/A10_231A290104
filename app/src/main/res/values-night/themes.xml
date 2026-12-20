@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.A10_231A290104" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Bật chuyển cảnh Activity để NC3 (shared element) hoạt động -->
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+
+    <style name="Theme.A10_231A290104" parent="Base.Theme.A10_231A290104" />
+</resources>

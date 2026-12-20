@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">A10_231A290104</string>
+    <string name="title">Lab A10 – Album ảnh</string>
+    <string name="huong_dan">Chạm vào một ảnh để xem lớn, rồi vuốt ngang để chuyển ảnh.</string>
+    <string name="doi_cot">Đổi số cột</string>
+    <string name="desc_anh">Ảnh trong album</string>
+    <string name="anh_so">Ảnh %1$d</string>
+    <string name="so_cot">Đang hiển thị %1$d cột</string>
+    <string name="chi_so">%1$d / %2$d</string>
+
+    <!-- NC2: lưới so le -->
+    <string name="luoi_so_le">Lưới so le</string>
+    <string name="luoi_deu">Lưới đều</string>
+    <string name="trang_thai_so_le">Đang hiển thị %1$d cột – so le</string>
+    <string name="xem_anh">Xem ảnh</string>
+
+    <!-- NC4: xóa ảnh -->
+    <string name="xoa_anh">Xóa ảnh</string>
+    <string name="da_xoa">Đã xóa %1$s</string>
+    <string name="hoan_tac">Hoàn tác</string>
+    <string name="da_khoi_phuc">Đã khôi phục %1$s</string>
+    <string name="album_trong">Album đã hết ảnh.\nMở lại app để khôi phục đủ 8 ảnh.</string>
+
+    <!-- NC1: GridView -->
+    <string name="mo_gridview">GridView (NC1)</string>
+    <string name="tieu_de_gridview">NC1 – GridView + BaseAdapter</string>
+    <string name="huong_dan_gridview">Cùng 8 ảnh, dựng lại bằng GridView đời cũ (BaseAdapter + ViewHolder tự viết). Chạm vào ô để xem phản hồi.</string>
+    <string name="doi_cot_gridview">Đổi số cột GridView</string>
+    <string name="so_cot_gridview">GridView đang hiển thị %1$d cột</string>
+    <string name="da_chon_gridview">GridView đã chọn: %1$s</string>
+</resources>
